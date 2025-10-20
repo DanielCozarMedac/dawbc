@@ -1,0 +1,2 @@
+if(unirDiscordClase)
+	dictadura = true;
